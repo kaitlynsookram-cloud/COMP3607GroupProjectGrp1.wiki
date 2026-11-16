@@ -40,9 +40,12 @@ The plugin is also designed to collect data during a BlueJ session without signi
 
 ### API (JavaDoc)
 
-Main API :
+Main API :[JavaDocs.zip](https://github.com/user-attachments/files/34941515/JavaDocs.zip)
 
-Test API :
+
+Test API :[TestJavaDocs.zip](https://github.com/user-attachments/files/34941522/TestJavaDocs.zip)
+
+
 
 
 
