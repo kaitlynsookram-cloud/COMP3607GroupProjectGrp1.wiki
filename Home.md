@@ -12,6 +12,7 @@
 ### Problem Being Addressed
 
 BlueJ allows students to write, compile, and run Java programs, but it does not provide a detailed breakdown of what happens during a coding session. For example, students cannot easily see how much time they spent editing code, how many compilation errors they made, or how their work progressed throughout the session.
+[index-all.html](https://github.com/user-attachments/files/34939006/index-all.html)
 
 We developed BlueJ Analytics to help with this by recording these activities automatically, so students can look back at their coding sessions and see what happened.
 
@@ -24,7 +25,7 @@ Our main objectives are to:
 - Track code edits and periods of inactivity.
 - Record successful and failed compilation attempts.
 - Keep track of compilation errors and their line numbers.
-- Monitor class changes and method executions.
+- Monitor class changes and method executions.[index-all.html](https://github.com/user-attachments/files/34939006/index-all.html)
 - Save the collected information in a JSON file.
 - Generate a PDF report showing the student's programming activity.
 - Apply object-oriented programming concepts and design patterns throughout the project.
@@ -36,3 +37,12 @@ BlueJ Analytics is a Java extension designed to track students' programming acti
 The project produces two main outputs: a JSON file and a PDF report. The JSON file stores the collected information in a more detailed format, including compilation timestamps, error counts, compilation duration, and changes in error counts. The PDF report presents this information in a simpler way using summaries, statistics, and graphs where useful. For example, a bar graph can help students see how their error counts change between compilations.
 
 The plugin is also designed to collect data during a BlueJ session without significantly affecting the application's performance. Session data is kept in memory while the extension runs, with the option of exporting it for later review. The project also considers performance when handling data collection and report generation.
+
+### API (JavaDoc)
+
+Main API :
+
+Test API :
+
+
+
