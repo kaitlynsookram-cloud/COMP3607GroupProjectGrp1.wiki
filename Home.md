@@ -12,7 +12,7 @@
 ### Problem Being Addressed
 
 BlueJ allows students to write, compile, and run Java programs, but it does not provide a detailed breakdown of what happens during a coding session. For example, students cannot easily see how much time they spent editing code, how many compilation errors they made, or how their work progressed throughout the session.
-[index-all.html](https://github.com/user-attachments/files/34939006/index-all.html)
+
 
 We developed BlueJ Analytics to help with this by recording these activities automatically, so students can look back at their coding sessions and see what happened.
 
@@ -25,7 +25,7 @@ Our main objectives are to:
 - Track code edits and periods of inactivity.
 - Record successful and failed compilation attempts.
 - Keep track of compilation errors and their line numbers.
-- Monitor class changes and method executions.[index-all.html](https://github.com/user-attachments/files/34939006/index-all.html)
+- Monitor class changes and method executions.
 - Save the collected information in a JSON file.
 - Generate a PDF report showing the student's programming activity.
 - Apply object-oriented programming concepts and design patterns throughout the project.
