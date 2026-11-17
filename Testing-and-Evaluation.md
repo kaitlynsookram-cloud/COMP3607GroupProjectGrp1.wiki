@@ -132,8 +132,8 @@ For our second scenario, we used a Calculator class. We changed the method from 
 
 We made fewer changes compared to the first scenario to see how this would affect the statistics and recommendations in the report.
 
-*Figure 6 – Medium activity PDF report*
-
+*Figure 7 – Medium activity PDF report*
+[analytics-report.pdf](https://github.com/user-attachments/files/34991073/analytics-report.pdf)
 
 ### Scenario 3 – Low Editing Activity
 
@@ -141,7 +141,7 @@ For our last scenario, we used a simple class called LowActivity. We only made a
 
 We wanted to see how the plugin handled a session with less editing activity and how this would affect the feedback given to the student.
 
-*Figure 7 – Low activity PDF report*
+*Figure 8 – Low activity PDF report*
 
 ### Comparing the Three Scenarios
 
