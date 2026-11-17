@@ -38,7 +38,11 @@ The project produces two main outputs: a JSON file and a PDF report. The JSON fi
 
 The plugin is also designed to collect data during a BlueJ session without significantly affecting the application's performance. Session data is kept in memory while the extension runs, with the option of exporting it for later review. The project also considers performance when handling data collection and report generation.
 
-### API (JavaDoc)
+The PDF report also provides recommendations based on the student's editing activity, compilation success rate and idle time. These recommendations are meant to help students identify areas where they can improve. The plugin does not automatically fix errors, grade assignments or determine a student's programming ability.
+
+### API Documentation (Javadoc)
+
+Javadoc was used to document the classes, methods and fields in our project. This makes it easier for other developers to understand the code and how the different parts of the system work.
 
 Main API :[JavaDocs.zip](https://github.com/user-attachments/files/34941515/JavaDocs.zip)
 
