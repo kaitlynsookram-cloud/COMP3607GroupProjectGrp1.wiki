@@ -1,6 +1,5 @@
 ### BlueJ Analytics
 
-- [Home](Home)
 - [Introduction](Introduction)
 - [Group Contributions](Group-Contributions)
 - [How to Run and Setup](How-to-Run-Setup)
