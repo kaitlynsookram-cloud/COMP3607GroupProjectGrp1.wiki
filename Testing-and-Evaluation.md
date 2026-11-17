@@ -142,6 +142,7 @@ For our last scenario, we used a simple class called LowActivity. We only made a
 We wanted to see how the plugin handled a session with less editing activity and how this would affect the feedback given to the student.
 
 *Figure 8 – Low activity PDF report*
+[analytics-report.pdf](https://github.com/user-attachments/files/34991149/analytics-report.pdf)
 
 ### Comparing the Three Scenarios
 
