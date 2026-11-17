@@ -123,7 +123,7 @@ For our first scenario, we used a HelloWorld class with two methods. We made sev
 
 We wanted this scenario to represent a student who was actively editing their code, compiling regularly and working through errors.
 
-*Figure 6 – High activity PDF report*
+*High activity PDF report*
 [analytics-report.pdf](https://github.com/user-attachments/files/34990978/analytics-report.pdf) 
 
 ### Scenario 2 – Medium Editing Activity
@@ -132,7 +132,7 @@ For our second scenario, we used a Calculator class. We changed the method from 
 
 We made fewer changes compared to the first scenario to see how this would affect the statistics and recommendations in the report.
 
-*Figure 7 – Medium activity PDF report*
+*Medium activity PDF report*
 [analytics-report.pdf](https://github.com/user-attachments/files/34991073/analytics-report.pdf)
 
 ### Scenario 3 – Low Editing Activity
@@ -141,7 +141,7 @@ For our last scenario, we used a simple class called LowActivity. We only made a
 
 We wanted to see how the plugin handled a session with less editing activity and how this would affect the feedback given to the student.
 
-*Figure 8 – Low activity PDF report*
+*Low activity PDF report*
 [analytics-report.pdf](https://github.com/user-attachments/files/34991149/analytics-report.pdf)
 
 ### Comparing the Three Scenarios
@@ -174,4 +174,4 @@ There are still some things we would like to improve, especially the accuracy of
 
 Our demonstration video shows how our plugin works in BlueJ, our testing process and the reports generated from the three different coding scenarios.
 
-[Watch our BlueJ Analytics Demonstration Video](INSERT_VIDEO_LINK)
+[Watch our BlueJ Analytics Demonstration Video](https://youtu.be/-H54IzLyOyE?si=TgcqddbLgXSdliUA)
