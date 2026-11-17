@@ -123,8 +123,8 @@ For our first scenario, we used a HelloWorld class with two methods. We made sev
 
 We wanted this scenario to represent a student who was actively editing their code, compiling regularly and working through errors.
 
-*Figure  – High activity PDF report*
-
+*Figure 6 – High activity PDF report*
+[analytics-report.pdf](https://github.com/user-attachments/files/34990978/analytics-report.pdf) 
 
 ### Scenario 2 – Medium Editing Activity
 
