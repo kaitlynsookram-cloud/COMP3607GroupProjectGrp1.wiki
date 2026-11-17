@@ -36,16 +36,26 @@ Factory Pattern Application: Every event needs System.currentTimeMillis() inject
 
 Links for methods,classes and fields
 •	Class Hierarchy: PdfReportGenerator and SummaryReport implement ReportStrategy.
+
 •	Class Hierarchy: JsonExporter extends DataExporter.
+
 •	Dependency: BlueJAnalyticsExtension depends on TelemetryCollector (calls INSTANCE.onEvent).
+ 
 •	Dependency: PdfReportGenerator depends on ReportDataAggregator (instantiates to get metrics).
+
 •	Method Dependency: TelemetryAnalyzer.compileSuccessRate() is invoked via ReportDataAggregator.successRate which is used by PdfReportGenerator.writeRecommendations.
+
 •	Field Dependency: BlueJAnalyticsExtension uses the EventFactory static methods to create events before passing them to the TelemetryCollector.
+
+
 
 Benefits of using patterns:
 •	Observer (TelemetryCollector): Primary benefit is loose coupling; the BlueJAnalyticsExtension (which generates events) does not need to know about PdfReportGenerator or JsonExporter. It only knows about TelemetryCollector. This makes it trivial to add new features (e.g., a live graph) by just implementing TelemetryObserver and registering it without touching the extension code.
+
 •	Strategy (ReportStrategy): Enables the Open/Closed Principle, if the requirements change and a CsvReportGenerator is needed, it can be added without modifying the BlueJAnalyticsExtension or the ReportDataAggregator. The system is open for extension but closed for modification.
+
 •	Template Method (DataExporter): This enforces code reuse and consistency, the validation and post processing steps are written once in the abstract class. Subclasses only worry about the specific formatting (JSON vs. XML). It guarantees that every export is validated before being saved.
+
 •	Facade (ReportDataAggregator): Simplifies the interface for the report generators. Instead of PdfReportGenerator needing to filter through a list of TelemetryEvent objects and perform calculations, it calls agg.successRate() reducing the complexity of the report generation classes and making them easier to test.
 
 
