@@ -1,4 +1,4 @@
-# BlueJ Analytics Project Wiki Home Page
+# Home Page
 
 ### Project Name: BlueJ Analytics
 
